@@ -65,7 +65,6 @@ Gosto de construir soluções que geram impacto direto — desde painéis e pipe
     <td width="30%" align="center"><b>Tools & Productivity</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=vscode" title="VS Code" alt="VS Code" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=postman" title="Postman" alt="Postman" width="48" height="48"/>
       <img src="https://skillicons.dev/icons?i=obsidian" title="Obsidian" alt="Obsidian" width="48" height="48"/>
     </td>
   </tr>
