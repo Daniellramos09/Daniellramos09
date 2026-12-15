@@ -13,9 +13,11 @@ Gosto de construir soluções que geram impacto direto — desde painéis e pipe
 ## 🛠️ Tech Stack & Tools
 
 <table>
-  <tr>
+    <tr>
     <td width="30%" align="center"><b>Data & Analytics</b></td>
     <td>
+      <img src="https://img.icons8.com/color/48/power-bi.png" title="Power BI" alt="Power BI" width="48" height="48"/>
+      <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" title="Excel" alt="Excel" width="48" height="48"/>
       <img src="https://skillicons.dev/icons?i=py" title="Python (pandas, NumPy)" alt="Python" width="48" height="48"/>
       <img src="https://skillicons.dev/icons?i=postgres" title="SQL / PostgreSQL" alt="SQL" width="48" height="48"/>
       <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="48" height="48"/>
