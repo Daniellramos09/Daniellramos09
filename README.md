@@ -1,13 +1,10 @@
-# ☕🍃 Daniel Expedito - Desenvolvedor
+# Daniel Expedito — Dados & Desenvolvimento
 
-🏆 Estudante de Análise e Desenvolvimento de Sistemas na Fatec e formado em Programação de Jogos Digitais pela ETEC. Tenho experiência em projetos acadêmicos e freelance, sempre com forte foco em **desenvolvimento Back-end e construção de APIs RESTful**.
+Sempre gostei de resolver problemas reais das pessoas e encontrei na tecnologia a melhor forma de fazer isso na prática.
 
-🎓 Atualmente curso Análise e Desenvolvimento de Sistemas na Fatec, Faculdade Pública do Estado de São Paulo. 
+Sou estudante de Análise e Desenvolvimento de Sistemas na Fatec e técnico em Programação de Jogos Digitais pela ETEC. Hoje direciono meus estudos e projetos para **Análise e Engenharia de Dados** (SQL, Python, Power BI e ETL) e **Desenvolvimento Back-end & Cloud** (Java, Spring Boot, APIs REST, Docker, AWS e Oracle Cloud).
 
-☁️ **Certificação:** Oracle Cloud Infrastructure (OCI) Foundations Associate.
-
-👨‍🎓 No momento, estou aprofundando meus conhecimentos em Java, Spring Boot, Docker, Cloud (AWS) e metodologias ágeis (Scrum).
-
+Gosto de construir soluções que geram impacto direto — desde painéis e pipelines de dados para apoiar decisões até automações que conectam pessoas a oportunidades reais.
 <br>
 
 <br>
